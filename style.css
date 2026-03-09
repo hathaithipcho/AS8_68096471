@@ -4,6 +4,26 @@ body {
     font-family: 'Itim', cursive;
 }
 
+.navbar {
+    font-family: 'Itim', cursive;
+    padding: 15px 0;
+}
+
+.navbar-brand {
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+.nav-link {
+    font-size: 1.1rem;
+    margin-left: 20px;
+}
+
+.navbar-toggler:focus {
+    box-shadow: none;
+    border: 1px solid rgba(255,255,255,0.5);
+}
+
 .jumbotron-banner {
     height: 480px;
     background: linear-gradient(rgba(255, 255, 255, 0.4), rgba(255, 255, 255, 0.4)), 
