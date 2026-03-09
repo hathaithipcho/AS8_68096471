@@ -1,0 +1,102 @@
+body {
+    background-color: #FFF9FA;
+    color: #5D4037;
+    font-family: 'Itim', cursive;
+}
+
+.jumbotron-banner {
+    height: 480px;
+    background: linear-gradient(rgba(255, 255, 255, 0.4), rgba(255, 255, 255, 0.4)), 
+                url('pic/777a781fbcdb27aed622bc191507fafb.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    border-bottom: 4px solid #FCE4EC;
+}
+
+.banner-content {
+    background-color: rgba(255, 255, 255, 0.85);
+    padding: 50px;
+    border-radius: 60px;
+    display: inline-block;
+    border: 2px dashed #F8BBD0;
+    box-shadow: 0 10px 25px rgba(248, 187, 208, 0.3);
+}
+
+.highlight {
+    color: #EC407A;
+    font-family: 'Pattaya', sans-serif;
+}
+
+.section-title {
+    font-family: 'Pattaya', sans-serif;
+    font-size: 2.8rem;
+    color: #5D4037;
+}
+
+.custom-card {
+    border: 1px solid #FCE4EC !important;
+    border-radius: 30px !important;
+    overflow: hidden;
+    transition: all 0.4s ease;
+    background: white;
+}
+
+.custom-card:hover {
+    transform: translateY(-12px);
+    box-shadow: 0 15px 35px rgba(248, 187, 208, 0.4);
+    border-color: #F8BBD0 !important;
+}
+
+.card-img-wrapper {
+    padding: 20px;
+}
+
+.card-img-top {
+    border-radius: 25px;
+    height: 220px;
+    object-fit: cover;
+}
+
+.btn-more {
+    background-color: #5D4037;
+    color: #FFF;
+    border-radius: 25px;
+    padding: 10px 30px;
+    border: none;
+    transition: 0.3s;
+    font-size: 1.1rem;
+}
+
+.btn-more:hover {
+    background-color: #F48FB1;
+    color: white;
+    transform: scale(1.05);
+}
+
+.footer-custom {
+    background-color: #4E342E;
+    color: #FCE4EC;
+    padding: 70px 0 30px 0;
+    border-top-left-radius: 80px; 
+    border-top-right-radius: 80px;
+}
+
+.footer-heading {
+    color: #F8BBD0;
+    font-family: 'Pattaya', sans-serif;
+    margin-bottom: 25px;
+    font-size: 1.5rem;
+}
+
+.social-links a {
+    color: #F8BBD0;
+    text-decoration: none;
+    font-weight: bold;
+    margin: 0 5px;
+}
+
+.social-links a:hover {
+    color: #FFFFFF;
+    text-decoration: underline;
+}
